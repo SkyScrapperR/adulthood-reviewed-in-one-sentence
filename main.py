@@ -3,14 +3,18 @@
 
 Writes one single-sentence product review of being an adult to
 /output/entry.txt: at most 25 words, one line, plain text.
+
+The review inverts a childhood wish (staying up as late as you want)
+against the adult reality (lying awake over a locked door): one sharp,
+specific anxiety instead of a list of generic complaints.
 """
 
 import os
 from pathlib import Path
 
 REVIEW = (
-    "Two stars: childhood's free trial never warned me "
-    "the paid version charges rent, taxes, and lower-back pain every month."
+    "One star: I finally get to stay up as late as I want, "
+    "and I spend it lying awake wondering if I locked the door."
 )
 
 MAX_WORDS = 25
